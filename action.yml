@@ -1,5 +1,5 @@
-name: "TAVARDT: HTTP Security & CNCS & RGPD Art. 32 Auditor"
-description: "Audita cabeçalhos HTTP de segurança segundo o CNCS e o RGPD Art. 32.º."
+name: "TAVARDT: Auditor de Segurança HTTP, CNCS & RGPD Art. 32.º"
+description: "Verifica cabeçalhos HTTP, HSTS, CSP e ocultação de servidor segundo o CNCS e o Art. 32.º do RGPD."
 author: "TAVARDT"
 branding:
   icon: "shield"

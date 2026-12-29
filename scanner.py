@@ -266,7 +266,7 @@ def scan_url(target_url, timeout=12):
 
 
 def format_markdown(report):
-    status = "PASS" if report["compliant"] else "NEEDS WORK"
+    status = STR["ok"] if report["compliant"] else STR["fail"]
     lines = [
         f"### Auditoria HTTP de Segurança & CNCS & RGPD Art. 32: {report['url']}",
         "",
