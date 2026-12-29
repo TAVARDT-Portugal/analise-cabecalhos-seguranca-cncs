@@ -6,7 +6,7 @@
 
 # Auditor de Cabeçalhos HTTP & CNCS & RGPD Art. 32
 
-[![CI](https://github.com/TAVARDT-Portugal/http-security-scanner-pt/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-Portugal/http-security-scanner-pt/actions/workflows/ci.yml)
+[![CI](https://github.com/TAVARDT-Portugal/analise-cabecalhos-seguranca-cncs/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-Portugal/analise-cabecalhos-seguranca-cncs/actions/workflows/ci.yml)
 [![TAVARDT Diagnóstico Web](https://img.shields.io/badge/TAVARDT-Diagn%C3%B3stico%20Web-1e00ff.svg)](https://tools.tavardt.com/pt/analise-cabecalhos-seguranca/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -56,7 +56,7 @@ jobs:
   http-security:
     runs-on: ubuntu-latest
     steps:
-      - uses: TAVARDT-Portugal/http-security-scanner-pt@v1
+      - uses: TAVARDT-Portugal/analise-cabecalhos-seguranca-cncs@v1
         with:
           target: https://ag.tavardt.com/pt/
           strict: "true"
