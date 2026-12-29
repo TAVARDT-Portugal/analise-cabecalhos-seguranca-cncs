@@ -30,15 +30,15 @@ Quadro Nacional de Referência para a Cibersegurança (CNCS), RGPD Art. 32.º e 
 ## 2. Utilização Rápida (CLI Sem Dependências)
 
 ```bash
-python scanner.py https://ag.tavardt.com/pt/
-python scanner.py https://ag.tavardt.com/pt/ --markdown --strict
+python scanner.py https://o-seu-site.pt
+python scanner.py https://o-seu-site.pt --markdown --strict
 ```
 
 ```text
 ==============================================================
   TAVARDT: Auditor HTTP de Segurança & CNCS & RGPD Art. 32
 ==============================================================
-  Alvo: https://ag.tavardt.com/pt/
+  Alvo: https://o-seu-site.pt
   Pontuação:  [####################] 100/100 (Nota A+)
   Estado: CONFORME (>= 80)
 ==============================================================
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: TAVARDT-Portugal/analise-cabecalhos-seguranca-cncs@v1
         with:
-          target: https://ag.tavardt.com/pt/
+          target: https://o-seu-site.pt
           strict: "true"
           format: "markdown"
 ```
@@ -100,7 +100,7 @@ Configure a GitHub Action com `strict: "true"` para falhar automaticamente qualq
 ## Ligações Úteis
 
 * **Analisador Web Gratuito:** https://tools.tavardt.com/pt/analise-cabecalhos-seguranca/
-* **Portal Corporativo:** https://ag.tavardt.com/pt/
+* **Portal Corporativo:** https://o-seu-site.pt
 * **Contacto Técnico:** https://ag.tavardt.com/pt/contacto/
 
 ***
